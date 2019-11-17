@@ -1,4 +1,4 @@
-The steps in this tutorial assumes you have processed the steps mentioned in the Installation page.
+The steps in this tutorial assumes you have processed the steps mentioned in the [Installation Page](https://github.com/TheEternalCitizens/mudlet-integration/wiki/Installation).
 
 To connect, first start mudlet. Its short cut looks like:
 ![](https://user-images.githubusercontent.com/54369722/69014394-d515c580-0957-11ea-862d-cda6c4169258.png)
