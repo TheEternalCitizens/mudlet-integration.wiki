@@ -5,4 +5,7 @@ If you are downloading from chrome you may be prompted that this file `is not co
 
 Once the download is complete you will need to run TECWindowsInstaller.exe. It will install mudlet if it is not already downloaded. It will download a mudlet profile for `The Eternal City` also.
 
+Because Parthia is not a common application windows SmartScreen will prompt You: ![](https://user-images.githubusercontent.com/54369722/69014619-160ed980-095a-11ea-9e19-8ba10f41dcaa.png)
+Click more info, than `Run Anyway`: ![](https://user-images.githubusercontent.com/54369722/69014649-77cf4380-095a-11ea-93f9-d4a98cfd318b.png)
+
 If you would like assistance connecting to `The Eternal City` please follow the steps in: [Connection Page](https://github.com/TheEternalCitizens/mudlet-integration/wiki/Connect)
