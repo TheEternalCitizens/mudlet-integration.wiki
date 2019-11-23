@@ -3,11 +3,10 @@ While the update process is very mutable, it is not very easy to understand.
 
 tecUpdate.config() creates variables needed for updates. Update process is intentional self contained.
 Within that function are serveral variables. We will cover:
-tecUpdate.download_path is the URL of the release of Parthia this person is using. Intended so beta testers can have their own release.\n
-
-tecUpdate.version WITH an s at the end, is the version of Parthia currently in use.
-tecUpdate.versions contains a full list of parthia versions. This is used only to easily create a file to upload to tecUpdate.download, tecClientVersions.lua
-tecUpdate.scriptNames names of all packages we want to download from tecUpdate.download .xml or .mpackage files. This list also gets uploaded to tecUpdate.download file name: tecClientScriptNames.lua
+tecUpdate.download_path is the URL of the release of Parthia this person is using. Intended so beta testers can have their own release.<br>
+tecUpdate.version WITH an s at the end, is the version of Parthia currently in use.<br>
+tecUpdate.versions contains a full list of parthia versions. This is used only to easily create a file tecClientVersions.lua to upload to tecUpdate.download.<br>
+tecUpdate.scriptNames names of all packages we want to download from tecUpdate.download .xml or .mpackage files. This list also gets uploaded to tecUpdate.download file name: tecClientScriptNames.lua<br>
 
 Update process
 tecUpdate.checkVersion() downloads tecClientVersions.lua.
