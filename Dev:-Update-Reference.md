@@ -1,4 +1,4 @@
-# Automated Updates.
+# Automated Updates
 While the update process is very mutable, it is not very easy to understand. 
 
 ### `tecUpdate.config()` 
