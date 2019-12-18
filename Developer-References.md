@@ -14,3 +14,5 @@ Strings<br>
 Text to speech<br>
 [Text to speech overview](https://wiki.mudlet.org/w/Manual:Text-to-Speech)<br>
 [Text to speech functions](https://wiki.mudlet.org/w/Manual:Text_to_Speech_Functions)<br>
+
+docs.coronalabs.com is referenced in several links. In all the cases of the links used I referenced libraries supported by mudlet out of the box. If you browse to other locations on that site, there may be libraries that you would need to import into mudlet. I use that site because I liked its format.
