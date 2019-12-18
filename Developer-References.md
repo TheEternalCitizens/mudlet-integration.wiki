@@ -3,7 +3,8 @@ Please list the sites you use for lua and mudlet reference development here.
 GUI Or UI<br>
 [Geyser Tutorials](https://wiki.mudlet.org/w/Manual:Geyser)<br>
 [Geyser functions and variables](https://www.mudlet.org/geyser/files/index.html)<br>
-[GUIframe - Drag and Drop Framework](https://forums.mudlet.org/viewtopic.php?f=6&t=22636)
+[GUIframe - Drag and Drop Framework](https://forums.mudlet.org/viewtopic.php?f=6&t=22636)<br>
+[QT Stylesheets](https://doc.qt.io/qt-5/stylesheet-reference.html) Useful for the list of properies. The only item we have access to in `List of Stylable Widgets` is QLabel.
 
 Strings<br>
 [String Patterns](https://www.lua.org/pil/20.2.html)<br>
