@@ -15,7 +15,7 @@ controls what geyesr objects show in the current UI manager.<br>
 You must first add a geyser object to tecGeyserWindows table. To add a geyser object to the tecGeyserWindows table refer to: tecConfigGeyserWindows function.<br>
 <b>Usage:</b><br>
 tecSetGeyserUIObjects(objectName, mode, displayToScreen)<br>
-objectName is the name of the geyser object or all for all managed windows.<br>
-Mode is true if you would like to add the geyser object the current UI manager.<br>
-mode is false if you would like to remove the geyser object from the current UT manager.<br>
+objectName type is string. The name of the geyser object or "all" for all managed windows.<br>
+Mode true, if you would like to add the geyser object the current UI manager.<br>
+mode false, if you would like to remove the geyser object from the current UT manager.<br>
 displayToScreen is true if you would like the player to see these additions or removals.<br>
