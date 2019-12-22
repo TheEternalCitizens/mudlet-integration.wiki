@@ -9,7 +9,7 @@ tecConfigGeyserWindows(false) if you would like to load changes made in tecConfi
 tecConfigGeyserWindows is a config function. Meaning it is intended to config something for other function(s).<br>
 Config functions require you editing them directly.<br>
 tecConfigGeyserWindows is located in TEC Client Scripts -> GUI<br>
-to edit tecConfigGeyserWindows I provided premade code in tecConfigGeyserWindows it is clearly marked COPY BELOW and COPY ABOVE. The section to paste that code is labeled --PASTE code below this line. The premade code as a reference in tecConfigGeyserWindows on how to properly the copied and pasted code.
+to edit tecConfigGeyserWindows there is premade code in tecConfigGeyserWindows it is clearly marked COPY BELOW and COPY ABOVE. The section to paste that code is labeled --PASTE code below this line. The premade code as a reference in tecConfigGeyserWindows on how to properly the copied and pasted code.
 
 <b><u>tecSetGeyserUIObjects</b></u><br>
 controls what geyesr objects show in the current UI manager.<br>
