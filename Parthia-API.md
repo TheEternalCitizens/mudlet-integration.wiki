@@ -1,6 +1,6 @@
 Parthia contains many prepackaged functions.
 
-<b>tecConfigGeyserWindows</b><br>
+<b><u>tecConfigGeyserWindows</U></b><br>
 configures tecGeyserWindows, a table that contains geyers containers<br>
 Usage is:<br>
 tecConfigGeyserWindows(true) if you would like the table to be cleared and loaded fresh.<br>
