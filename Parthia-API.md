@@ -2,7 +2,7 @@ Parthia contains many prepackaged functions.
 
 <b><u>tecConfigGeyserWindows</U></b><br>
 configures tecGeyserWindows, a table that contains geyers containers<br>
-Usage is:<br>
+<b>Usage:</b><br>
 tecConfigGeyserWindows(true) if you would like the table to be cleared and loaded fresh.<br>
 tecConfigGeyserWindows(false) if you would like to load changes made in tecConfigGeyserWindows to the tecGeyserWindows table.<br>
 tecConfigGeyserWindows is a config function. Meaning it is intended to config something for other function(s).<br>
