@@ -13,7 +13,8 @@ to edit tecConfigGeyserWindows I provided premade code in tecConfigGeyserWindows
 <b><u>tecSetGeyserUIObjects</b></u><br>
 controls what geyesr objects show in the current UI manager.<br>
 You must first add a geyser object to tecGeyserWindows table. To add a geyser object to the tecGeyserWindows table refer to: tecConfigGeyserWindows function.<br>
-tecSetGeyserUIObjects is used with the "display remove" and "display add" aliases.<br>
+tecSetGeyserUIObjects is used in the "display remove" and "display add" aliases.<br>
+tecSetGeyserUIObjects("all", true) automatically runs at the end of scripts. In script "Post Initilization".<br>
 <b>Usage:</b><br>
 tecSetGeyserUIObjects(objectName, mode, displayToScreen)<br>
 objectName type is string. The name of the geyser object or "all" for all managed windows.<br>
