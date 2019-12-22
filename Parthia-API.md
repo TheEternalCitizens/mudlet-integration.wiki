@@ -9,3 +9,13 @@ tecConfigGeyserWindows is a config function. Meaning it is intended to config so
 Config functions require you editing them directly.<br>
 tecConfigGeyserWindows is located in TEC Client Scripts -> GUI<br>
 to edit tecConfigGeyserWindows I provided premade code in tecConfigGeyserWindows it is clearly marked COPY BELOW and COPY ABOVE. The section to paste that code is labeled --PASTE code below this line. The premade code as a reference in tecConfigGeyserWindows on how to properly the copied and pasted code.
+
+<b><u>tecSetGeyserUIObjects</b></u><br>
+controls what geyesr objects show in the current UI manager.<br>
+You must first add a geyser object to tecGeyserWindows table. To add a geyser object to the tecGeyserWindows table refer to: tecConfigGeyserWindows function.<br>
+<b>Usage:<b><br>
+tecSetGeyserUIObjects(objectName, mode, displayToScreen)
+objectName is the name of the geyser object or all for all managed windows.<br>
+Mode is true if you would like to add the geyser object the current UI manager.<br>
+mode is false if you would like to remove the geyser object from the current UT manager.<br>
+displayToScreen is true if you would like the player to see these additions or removals.<br>
