@@ -2,6 +2,7 @@ Parthia contains many prepackaged functions.
 
 <b><u>tecConfigGeyserWindows</U></b><br>
 configures tecGeyserWindows, a table that contains geyers containers. We are gathering this table to allow easy support for multiple UI managers.<br>
+tecConfigGeyserWindows(true) is automatically run on startup in the tecSetGeyserUIObjects function.<br>
 <b>Usage:</b><br>
 tecConfigGeyserWindows(true) if you would like the table to be cleared and loaded fresh.<br>
 tecConfigGeyserWindows(false) if you would like to load changes made in tecConfigGeyserWindows to the tecGeyserWindows table.<br>
