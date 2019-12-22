@@ -10,7 +10,7 @@ A method to easily apply affects to geyser labels is [setLabelStyleSheet](https:
 Strings<br>
 [String Patterns](https://www.lua.org/pil/20.2.html) patterns used during string searches.<br>
 [String Functions](https://docs.coronalabs.com/api/library/string/index.html) functions used during string searches.<br>
-[Regex Cheatsheet](https://www.rexegg.com/regex-quickstart.html) regex is supported in mudlet. For you can use regex for triggers.<br>
+[Regex Cheatsheet](https://www.rexegg.com/regex-quickstart.html) regex is supported in mudlet. For example you can use regex for triggers.<br>
 [Mudlet's supported regex functions](http://rrthomas.github.io/lrexlib/manual.html) All string functions have a regex clone. For example rex.gsub rather than string.gsub.
 
 Text to speech<br>
