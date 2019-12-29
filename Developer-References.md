@@ -13,6 +13,9 @@ Strings<br>
 [Regex Cheatsheet](https://www.rexegg.com/regex-quickstart.html) regex is supported in mudlet. For example you can use regex for triggers.<br>
 [Mudlet's supported regex functions](http://rrthomas.github.io/lrexlib/manual.html) All string functions have a regex clone. For example rex.gsub rather than string.gsub.
 
+Tables<br>
+[Mudlets Table functions](https://wiki.mudlet.org/w/Manual:Table_Functions#table.update)
+
 Text to speech<br>
 [Text to speech overview](https://wiki.mudlet.org/w/Manual:Text-to-Speech)<br>
 [Text to speech functions](https://wiki.mudlet.org/w/Manual:Text_to_Speech_Functions)<br>
