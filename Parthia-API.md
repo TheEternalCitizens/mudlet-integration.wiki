@@ -6,7 +6,7 @@ It's primary purpose is to add and remove windows without making the change perm
 If a window has been disable with `display disable windowName` it will not appear when tecSetGeyserUIObjects(windowName,true) is run. It needs to be enabled to add the window to a UI manager.<br>
 As a second function, this command allows developers to add and remove windows without the concern of permanently enabling or disabling them.<br>
 You must first add a geyser object to tecGeyserWindows table. To add a geyser object to the tecGeyserWindows table refer to: tecAddToUIManager function.<br>
-tecSetGeyserUIObjects is used in the "display remove" and "display add" aliases.<br>
+tecSetGeyserUIObjects is used in the `display remove` and `display add` aliases.<br>
 tecSetGeyserUIObjects("all", true) automatically runs at the end of scripts. In script "Post Initilization".<br>
 <b>Usage:</b><br>
 tecSetGeyserUIObjects(objectName, mode, displayToScreen)<br>
