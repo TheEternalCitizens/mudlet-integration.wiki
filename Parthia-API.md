@@ -11,7 +11,7 @@ Enable and show a window to display. This can also be done with command `display
 <b><u>GetUIManager</b></u><br>
 Returns the name of the UI Manager currently in use.<br>
 Supported UI Managers are: "GUIframe" and "none".<br>
-This is controlled with command `display manager name`<br>
+This function exists so code can be written that is UI manager specific.<br>
 
 
 <b><u>UIManagerShowWindow</b></u><br>
