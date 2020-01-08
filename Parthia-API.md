@@ -1,6 +1,11 @@
 Parthia contains many prepackaged functions.
 
-<b><u>tecSetGeyserUIObjects</b></u><br>
+<b><u>UIManagerRegisterWindow</b></u><br>
+Registers a geyser window to be managed with UIManager.<br>
+Usage `UIManagerRegisterWindow(geyserContainer, displayToScreen)`, where geyserContainer is a geyser container you have made. displayToScreen is if you would like progress and events displayed to the player.<br>
+For a geyser container to be controlled with UIManager it has to first be registered. This registration has to occur at startup. A good place would be to put it at the bottom of the script that creates the geyser container you want managed.<br>
+
+<b><u>UIManagerShowWindow</b></u><br>
 Controls what geyser objects show in the current UI manager.<br>
 It's primary purpose is to add and remove windows without making the change permanent. Mainly this is needed so windows can be added to a UI manager on startup without permanently enabling that window.<br>
 If a window has been disable with `display disable windowName` it will not appear when tecSetGeyserUIObjects(windowName,true) is run. It needs to be enabled to add the window to a UI manager.<br>
