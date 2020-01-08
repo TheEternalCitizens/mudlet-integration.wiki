@@ -16,6 +16,7 @@ This function exists because the only other method to create themes would be to 
 <b><u>getPercentOfMainWindow</b></u><br>
 Usage getPercentOfMainWindow(percent) returns a percent of the width and height of the main window.<br>
 Example of usage: `thirdMainWidth, thirdMainHeight = getPercentOfMainWindow(33)`.<br>
+This function is intended to be used within `UIManagerGUIframeThemes`.
 
 <b><u>GetUIManager</b></u><br>
 Returns the name of the UI Manager currently in use.<br>
