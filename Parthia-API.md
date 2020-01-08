@@ -8,11 +8,15 @@ For a geyser container to be controlled with UIManager it has to first be regist
 <b><u>UIManagerEnableWindow</b></u><br>
 Enable and show a window to display. This can also be done with command `display window enable "nameofyourwindow"`.<br>
 
+<b><u>UIManagerGUIframeThemes</b></u><br>
+This is a config function. It creates layout themes. These themes are controlled with `display layout themeName`<br>
+Usage requires copying a template table and pasting it into a dedicated area within UIManagerGUIframeThemes. Within the `UIManagerGUIframeThemes(displayToScreen)` script you will see detailed instructions on how to do this.<br>
+This function exists because the only other method to create themes would be to save them to file. TEC is not able to send files over telnet.<br>
+
 <b><u>GetUIManager</b></u><br>
 Returns the name of the UI Manager currently in use.<br>
 Supported UI Managers are: "GUIframe" and "none".<br>
 This function exists so code can be written that is UI manager specific.<br>
-
 
 <b><u>UIManagerShowWindow</b></u><br>
 Controls what geyser objects show in the current UI manager.<br>
