@@ -3,7 +3,16 @@ Parthia contains many prepackaged functions.
 <b><u>UIManagerRegisterWindow</b></u><br>
 Registers a geyser window to be managed with UIManager.<br>
 Usage `UIManagerRegisterWindow(geyserContainer, displayToScreen)`, where geyserContainer is a geyser container you have made. displayToScreen is if you would like progress and events displayed to the player.<br>
-For a geyser container to be controlled with UIManager it has to first be registered. This registration has to occur at startup. A good place would be to put it at the bottom of the script that creates the geyser container you want managed.<br>
+For a geyser container to be controlled with UIManager it has to first be registered. This registration has to occur at startup. A good place would be to put it at the bottom of the script that creates the geyser container you want managed. A managed window is NOT enabled by default.<br>
+
+<b><u>UIManagerEnableWindow</b></u><br>
+Enable and show a window to display. This can also be done with command `display window enable "nameofyourwindow"`.<br>
+
+<b><u>GetUIManager</b></u><br>
+Returns the name of the UI Manager currently in use.<br>
+Supported UI Managers are: "GUIframe" and "none".<br>
+This is controlled with command `display manager name`<br>
+
 
 <b><u>UIManagerShowWindow</b></u><br>
 Controls what geyser objects show in the current UI manager.<br>
