@@ -13,6 +13,10 @@ This is a config function. It creates layout themes. These themes are controlled
 Usage requires copying a template table and pasting it into a dedicated area within UIManagerGUIframeThemes. Within the `UIManagerGUIframeThemes(displayToScreen)` script you will see detailed instructions on how to do this.<br>
 This function exists because the only other method to create themes would be to save them to file. TEC is not able to send files over telnet.<br>
 
+<b><u>getPercentOfMainWindow</b></u><br>
+Usage getPercentOfMainWindow(percent) returns a percent of the width and height of the main window.<br>
+Example of usage: `thirdMainWidth, thirdMainHeight = getPercentOfMainWindow(33)`.<br>
+
 <b><u>GetUIManager</b></u><br>
 Returns the name of the UI Manager currently in use.<br>
 Supported UI Managers are: "GUIframe" and "none".<br>
