@@ -1,5 +1,7 @@
+Step 1.
 Parthia requires mudlet to run! [Dowload Mudlet's installere here](https://www.mudlet.org/download/)
 
+Step 2.
 Parthia has a windows installer.
 [Download Parthia installer here](https://github.com/TheEternalCitizens/mudlet-integration/releases/download/tecLatest/Install_Parthia.exe)
 
