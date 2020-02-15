@@ -9,6 +9,8 @@ Click the icon label `The Eternal City`: ![](https://user-images.githubuserconte
 
 Now click the `connect` button: ![](https://user-images.githubusercontent.com/54369722/69014460-93394f00-0958-11ea-9087-51ac13bccd6e.png)
 
+IMPORTANT!!! It will take up to 30 seconds for the client to load. It MAY show the `not responding message` while it adjusts the display. Please be patient.
+
 You will be prompted to login. Type your user name for the eternal city. ![](https://user-images.githubusercontent.com/54369722/69014477-d1367300-0958-11ea-8b4d-4616fcff4081.png)
 
 You will be prompted to enter your password. ![](https://user-images.githubusercontent.com/54369722/69014501-080c8900-0959-11ea-932e-5c3a53fb6b7e.png)
