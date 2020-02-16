@@ -18,7 +18,6 @@ No other steps at all. The installer will download then install mudlet, your par
 Please give Parthia up to 30 seconds to load after clicking connect.<br>
 This method will NOT work with Windows 7!<br>
 Some people have reported having issues in Windows 10.<br>
-High chance that your antivirus will prompt that TECWindowsInstaller.exe is a questionable exe.
 You will be propmpted by Google Chrome and Windows that this is not a commonly downloaded exe. Steps to continue through these prompts are at the bottom of this tutorial.
 
 # Google not commonly downloaded prompt
