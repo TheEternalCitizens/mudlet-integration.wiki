@@ -1,6 +1,6 @@
 ### Installing
 
-This is step by step series of examples that tell you how to install for linux or MacOS. If you are a using windows please follow the steps at
+This is step by step series of examples that tell you how to install for linux or MacOS. If you are a using windows please follow the steps at our [installation](https://github.com/TheEternalCitizens/mudlet-integration/wiki/Connect) page.
 
 Follow the git and github steps outlined [here](./CONTRIBUTING.md#how-to-use-git-and-github).
 
