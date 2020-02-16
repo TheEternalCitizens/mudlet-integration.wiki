@@ -2,13 +2,11 @@
 
 This is step by step series of examples that tell you how to install for linux or MacOS. If you are a using windows please follow the steps at our [Windows installation](https://github.com/TheEternalCitizens/mudlet-integration/wiki/Connect) page.
 
-Follow the git and github steps outlined [here](./CONTRIBUTING.md#how-to-use-git-and-github).
-
 Install [mudlet](https://www.mudlet.org/download/). Open it up, and add a new profile with `tec.skotos.net` as the host and `6730` as the port. Do not enter a character name and password.
 
 ![Screenshot from 2019-10-17 07-30-59](https://user-images.githubusercontent.com/3466499/67005268-38d67580-f0b0-11e9-9660-70ecffb995b7.png)
 
-Click "Offline" rather than "Connect" to load the profile without connecting. Open the "Module manager", which you can find in the "Toolbox" select menu in the toolbar at the top of the screen. "Install" all the `.xml` files in this project's `src/` directory, and set them to priority 1. Install `src/imgs.mpackage` as well, and set it to priority 0.
+Click "Offline" rather than "Connect" to load the profile without connecting. Open the "Package manager", which you can find in the "Toolbox" select menu in the toolbar at the top of the screen. "Install" all the `.xml` files in this project's `src/` directory. Install `src/imgs.mpackage` as well.
 
 ![Screenshot from 2019-10-31 18-10-17](https://user-images.githubusercontent.com/3466499/67989620-c619de00-fc09-11e9-849f-df91d68e8c6f.png)
 
