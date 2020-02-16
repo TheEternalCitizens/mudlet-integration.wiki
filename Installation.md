@@ -21,7 +21,7 @@ Some people have reported having issues in Windows 10.<br>
 You will be propmpted by Google Chrome and Windows that this is not a commonly downloaded exe. Steps to continue through these prompts are at the bottom of this tutorial.
 
 # Method 3 - Manual installation.
-Please follow the steps outline in the [MacOS & Linux installation](https://github.com/TheEternalCitizens/mudlet-integration/wiki/Mac-&-Linux)
+Please follow the steps outline in the [MacOS & Linux installation](https://github.com/TheEternalCitizens/mudlet-integration/wiki/Mac-&-Linux) tutorial to manually install Parthia.
 
 # Google not commonly downloaded prompt
 If you are downloading from chrome you may be prompted that this file `is not commonly downloaded`. To continue through this prompt, click the up arrow on the right of the prompt and click `keep`.<br>
