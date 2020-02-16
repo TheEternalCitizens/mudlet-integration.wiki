@@ -1,6 +1,7 @@
 # Method 1 - Most Compatible
 ### Step 1. Parthia requires mudlet to run! Dowload Mudlet's installere,
 <a href="https://www.mudlet.org/download/" target="_blank">here</a>
+<a href="https://www.mudlet.org/download/" target="_blank">Visit W3Schools.com!</a>
 <br>
 Follow the steps on Mudlet's installer before proceeding.
 
