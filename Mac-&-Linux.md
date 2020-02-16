@@ -8,7 +8,7 @@ Install [mudlet](https://www.mudlet.org/download/). Open it up, and add a new pr
 
 Click "Offline" rather than "Connect" to load the profile without connecting. Open the "Package manager", which you can find in the "Toolbox" select menu in the toolbar at the top of the screen. "Install" all the `.xml` files in this project's `src/` directory which can be found [here](https://github.com/TheEternalCitizens/mudlet-integration/tree/master/src). Install `src/imgs.mpackage` as well. Do NOT install `send-text-to-all-games.mpackage`
 
-![Screenshot from 2019-10-31 18-10-17](https://user-images.githubusercontent.com/3466499/67989620-c619de00-fc09-11e9-849f-df91d68e8c6f.png)
+![Screenshot from 2019-10-31 18-10-17](https://user-images.githubusercontent.com/54369722/74606862-ee86f480-50a1-11ea-9451-fa22941fb3fd.png)
 
 From this point on, you should be ready to tinker! Click "Connect" to connect to the game, and it will prompt you for your username and password. To edit some source code, open one of the files that you just installed -- for example, by clicking the "Scripts" button. Any changes you make here will be written back to your file system when you click "Save Profile". From here, you can use git to contribute your changes to this repository.
 
