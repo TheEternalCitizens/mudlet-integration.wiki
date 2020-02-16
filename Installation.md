@@ -20,7 +20,7 @@ This method will NOT work with Windows 7!<br>
 Some people have reported having issues in Windows 10.<br>
 You will be propmpted by Google Chrome and Windows that this is not a commonly downloaded exe. Steps to continue through these prompts are at the bottom of this tutorial.
 
-#Method 3 - Manual installation.
+# Method 3 - Manual installation.
 Please follow the steps outline in the [MacOS & Linux installation](https://github.com/TheEternalCitizens/mudlet-integration/wiki/Mac-&-Linux)
 
 # Google not commonly downloaded prompt
