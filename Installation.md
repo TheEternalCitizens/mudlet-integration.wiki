@@ -1,14 +1,14 @@
 # Method 1 - Most Compatible
-## Step 1. Parthia requires mudlet to run! [Dowload Mudlet's installere here](https://www.mudlet.org/download/)<br>
+### Step 1. Parthia requires mudlet to run! [Dowload Mudlet's installere here](https://www.mudlet.org/download/)<br>
 Follow the steps on Mudlet's installer before proceeding.
 
-## Step 2.
+### Step 2.
 Parthia has a windows installer.
 [Download parthia_installer.exe here](https://github.com/TheEternalCitizens/mudlet-integration/releases/download/tecLatest/Install_Parthia.exe)<br>
 You will be propmpted by Google Chrome and Windows that this is not a commonly downloaded exe. Steps to continue through these prompts are at the bottom of this tutorial.
 
 # Method 2 - Fully Automated, will not work on all systems.
-## Step 1. Download the [TECWindowsInstaller.exe](https://github.com/TheEternalCitizens/mudlet-integration/releases/download/tecLatest/TECWindowsInstaller.exe) and run it.<br>
+### Step 1. Download the [TECWindowsInstaller.exe](https://github.com/TheEternalCitizens/mudlet-integration/releases/download/tecLatest/TECWindowsInstaller.exe) and run it.<br>
 Not other steps at all. The installer will download and install mudlet, your parthia mudlet profile and start mudlet for you with `The Eternal City` selected. You only need to click the `Connect` button.<br>
 This method will NOT work with Windows 7. Some people have reported having issues in Windows 10. High chance that you you will prompted by your antivirus that it is a questionable exe.
 You will be propmpted by Google Chrome and Windows that this is not a commonly downloaded exe. Steps to continue through these prompts are at the bottom of this tutorial.
