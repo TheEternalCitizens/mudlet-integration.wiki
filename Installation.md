@@ -12,6 +12,8 @@ Full steps to running mudlet and connecting to Parthia can be found our wiki [co
 You will NOT want to fill in your user name in Mudlet's connect window.<br>
 Please give Parthia up to 30 seconds to load after clicking connect.<br>
 
+### Note - For any reason if Parthia does not run properly, you can run command `parthia repair` to resolve client issues.
+
 # Method 2 - Fully Automated, will not work on all systems.
 ### Step 1. Download the [TECWindowsInstaller.exe](https://github.com/TheEternalCitizens/mudlet-integration/releases/download/tecLatest/TECWindowsInstaller.exe) and run it.<br>
 No other steps at all. The installer will download then install mudlet, your parthia mudlet profile and start mudlet for you with `The Eternal City` selected. You only need to click the `Connect` button.<br>
