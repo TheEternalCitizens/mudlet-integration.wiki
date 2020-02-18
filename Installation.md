@@ -2,7 +2,7 @@
 ### Step 1. Parthia requires mudlet to run! Dowload Mudlet's installere, [here](https://www.mudlet.org/download/)
 Follow the steps on Mudlet's installer before proceeding.
 
-### Step 2.
+### Step 2. download & install Parthia
 Parthia has a windows installer.
 [Download parthia_installer.exe here](https://github.com/TheEternalCitizens/mudlet-integration/releases/download/tecLatest/Install_Parthia.exe)<br>
 You will be propmpted by Google Chrome and Windows that this is not a commonly downloaded exe. Steps to continue through these prompts are at the bottom of this tutorial.
@@ -22,8 +22,12 @@ This method will NOT work with Windows 7!<br>
 Some people have reported having issues in Windows 10.<br>
 You will be propmpted by Google Chrome and Windows that this is not a commonly downloaded exe. Steps to continue through these prompts are at the bottom of this tutorial.
 
+### Note - For any reason if Parthia does not run properly, you can run command `parthia repair` to resolve client issues.
+
 # Method 3 - Manual installation.
 Please follow the steps outline in the [MacOS & Linux installation](https://github.com/TheEternalCitizens/mudlet-integration/wiki/Mac-&-Linux) tutorial to manually install Parthia.
+
+### Note - For any reason if Parthia does not run properly, you can run command `parthia repair` to resolve client issues.
 
 # Google not commonly downloaded prompt
 If you are downloading from chrome you may be prompted that this file `is not commonly downloaded`. To continue through this prompt, click the up arrow on the right of the prompt and click `keep`.<br>
