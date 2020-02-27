@@ -6,14 +6,16 @@ Usage `pecho(message, talkOnly, forceSpeech)`
 `message` string variable is the message to display and talk.
 `talkOnly` boolean variable, if true a message will not display to screen. They will only be spoken by the tts system parthia talk.
 `forceSpeech` will for talk even if parthia talk is disabled. Intended for use with `parthia talk thoughts` and `parthia talk speech` commands.
+This function uses [cecho()](https://wiki.mudlet.org/w/Manual:UI_Functions#cecho) to display message to screen. Supports all its color tags.
 
 <b><u>pechoLink</b></u><br>
+display clickable message to screen and send to tts system parthia talk.
 Usage `pechoLink(message, command, hint, bool)` where
 `message` string variable, is the message to display and talk.
 `command` string variable, lua code to run when the echoLink is clicked
 `hint` string variable, tooltip hint that appears when the mouse. hovers over the echoLink.
-`bool` 
-This function  uses [cechoLink()](https://wiki.mudlet.org/w/Manual:UI_Functions#cechoLink) to show a clickable image to screen.
+`bool` OPTIONAL boolean needs to always be true. mudlet reference is  `requires argument for the colouring to work.` pechoLink always assumes true and will set it accordingly. This exists to easy convert cechoLink function calls to pechoLink.
+This function  uses [cechoLink()](https://wiki.mudlet.org/w/Manual:UI_Functions#cechoLink) to show a clickable image to screen. Supports all its color tags.
 
 <b><u>UIManagerRegisterWindow</b></u><br>
 Registers a geyser window to be managed with UIManager.<br>
