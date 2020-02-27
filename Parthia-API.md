@@ -7,6 +7,14 @@ Usage `pecho(message, talkOnly, forceSpeech)`
 `talkOnly` boolean variable, if true a message will not display to screen. They will only be spoken by the tts system parthia talk.
 `forceSpeech` will for talk even if parthia talk is disabled. Intended for use with `parthia talk thoughts` and `parthia talk speech` commands.
 
+<b><u>pechoLink</b></u><br>
+Usage `pechoLink(message, command, hint, bool)` where
+`message` string variable, is the message to display and talk.
+`command` string variable, lua code to run when the echoLink is clicked
+`hint` string variable, tooltip hint that appears when the mouse. hovers over the echoLink.
+`bool` 
+This function  uses [cechoLink()](https://wiki.mudlet.org/w/Manual:UI_Functions#cechoLink) to show a clickable image to screen.
+
 <b><u>UIManagerRegisterWindow</b></u><br>
 Registers a geyser window to be managed with UIManager.<br>
 Usage `UIManagerRegisterWindow(geyserContainer, displayToScreen)`, where geyserContainer is a geyser container you have made. displayToScreen is if you would like progress and events displayed to the player.<br>
