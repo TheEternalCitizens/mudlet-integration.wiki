@@ -1,5 +1,12 @@
 Parthia contains many prepackaged functions.
 
+<b><u>pecho</b></u><br>
+display message to screen and send to tts system parthia talk.
+Usage `pecho(message, talkOnly, forceSpeech)`
+`message` string variable is the message to display and talk.
+`talkOnly` boolean variable, if true a message will not display to screen. They will only be spoken by the tts system parthia talk.
+`forceSpeech` will for talk even if parthia talk is disabled. Intended for use with `parthia talk thoughts` and `parthia talk speech` commands.
+
 <b><u>UIManagerRegisterWindow</b></u><br>
 Registers a geyser window to be managed with UIManager.<br>
 Usage `UIManagerRegisterWindow(geyserContainer, displayToScreen)`, where geyserContainer is a geyser container you have made. displayToScreen is if you would like progress and events displayed to the player.<br>
