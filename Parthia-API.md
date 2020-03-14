@@ -54,3 +54,17 @@ objectName type is string. The name of the geyser object or "all" for all manage
 Mode true, if you would like to add the geyser object the current UI manager.<br>
 mode false, if you would like to remove the geyser object from the current UT manager.<br>
 displayToScreen is true if you would like the player to see these additions or removals.<br>
+
+<b><u>parthiaFileList(path)</b></u><br>
+returns a table containing files in a directory
+returns false if no files found.
+Will NOT return directories 
+<b>Usage:</b><br>
+local fileTable = parthiaFileList(getMudletHomeDir()..[[/imgs/tabs]])
+if fileTable then
+  for _, imageTypeValue in pairs(tecSettings.images) do
+    --loop through images
+  end --for pairs(tecSettings.images)
+else --no files were found
+  pecho("No files were found it "..getMudletHomeDir()..[[/imgs/tabs]].."\n")
+end --if fileTable
