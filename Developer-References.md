@@ -1,7 +1,8 @@
 Please list the sites you use for lua and mudlet reference development here.
 
-Aliase & Triggers
-[Mudlet Aliase tutorial](https://wiki.mudlet.org/w/Manual:Introduction#Making_a_Targetting_Alias)
+Mudlet Basics
+[Mudlet BASIC Trigger & Aliase tutorial](https://wiki.mudlet.org/w/Manual:Introduction#Making_a_Targetting_Alias)
+[Mudlet Manual](https://wiki.mudlet.org/w/Manual:Contents#Browsing_the_manual)
 
 GUI Or UI<br>
 [Geyser Tutorials](https://wiki.mudlet.org/w/Manual:Geyser) Parthia used mudlet's Geyser UI API.<br>
