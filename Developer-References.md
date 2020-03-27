@@ -10,6 +10,7 @@ GUI Or UI<br>
 [GUIframe - Drag and Drop Framework](https://forums.mudlet.org/viewtopic.php?f=6&t=22636) A geyser addon, that Parthia currently uses as its default UI manager.<br>
 A method to easily apply affects to geyser labels is [setLabelStyleSheet](https://wiki.mudlet.org/w/Manual:UI_Functions#setLabelStyleSheet).<br>
 [QT Stylesheets](https://doc.qt.io/qt-5/stylesheet-reference.html) Useful for the list of properies. The only item (That I know of) that we have access to in `List of Stylable Widgets` is QLabel.
+[emoji's](https://www.iemoji.com/emoji-cheat-sheet/all) Copy the glyf directly not the short hand.<br>
 
 Strings<br>
 [String Patterns](https://www.lua.org/pil/20.2.html) patterns used during string searches.<br>
