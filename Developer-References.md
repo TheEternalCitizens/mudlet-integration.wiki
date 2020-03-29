@@ -1,5 +1,10 @@
 Please list the sites you use for lua and mudlet reference development here.
 
+lua Basics<br>
+[lua basics videos](https://www.youtube.com/playlist?list=PLxgtJR7f0RBKGid7F2dfv7qc-xWwSee2O)<br>
+[Lua.org starting site](https://www.lua.org/start.html)<br>
+[lua reference manual](https://www.lua.org/manual/5.3/)<br>
+
 Mudlet Basics<br>
 [Mudlet BASIC Trigger & Aliase tutorial](https://wiki.mudlet.org/w/Manual:Introduction#Making_a_Targetting_Alias)<br>
 [Mudlet Manual](https://wiki.mudlet.org/w/Manual:Contents#Browsing_the_manual)
