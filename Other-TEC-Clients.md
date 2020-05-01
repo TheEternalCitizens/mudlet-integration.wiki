@@ -5,4 +5,6 @@ klient by Patrick Dattilio release and source is [https://github.com/PatrickDatt
 
 Centurion by Patrick Dattilio and ToothlessRebel is [https://github.com/ExposureSoftware/TEC-Client](https://github.com/ExposureSoftware/TEC-Client)<br>
 
-tecext a google chrome extension that allows you to write json scripts that are Orchill compatible. Developed by jdalley at: [https://github.com/jdalley/tecext](https://github.com/jdalley/tecext)
+tecext a google chrome extension that allows you to write json scripts that are Orchill compatible. Developed by jdalley at: [https://github.com/jdalley/tecext](https://github.com/jdalley/tecext)<br>
+
+Alice source: [http://game.eternalcitygame.com/Alice/](http://game.eternalcitygame.com/Alice/)
