@@ -2,7 +2,7 @@
 
 This is step by step series of examples that tell you how to install for linux or MacOS. If you are a using windows please follow the steps at our [Windows installation](https://github.com/TheEternalCitizens/mudlet-integration/wiki/Connect) page.
 
-Install [mudlet](https://www.mudlet.org/download/). Open it up, and add a new profile with `tec.skotos.net` as the host and `6730` as the port. Do not enter a character name and password.
+Install [mudlet](https://www.mudlet.org/download/). Open it up, and add a new profile with `game.eternalcitygame.com` as the host and `6730` as the port. Do not enter a character name and password.
 
 ![Screenshot from 2019-10-17 07-30-59](https://user-images.githubusercontent.com/3466499/67005268-38d67580-f0b0-11e9-9660-70ecffb995b7.png)
 
