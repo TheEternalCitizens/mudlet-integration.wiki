@@ -4,7 +4,7 @@ Follow the steps on Mudlet's installer before proceeding.
 
 ### Step 2. download & install Parthia
 Parthia has a windows installer.
-[Download parthia_installer.exe here](https://github.com/TheEternalCitizens/mudlet-integration/releases/download/tecLatest/Install_Parthia.exe)<br>
+[Download parthia_installer.exe here](https://github.com/TheEternalCitizens/mudlet-integration/raw/master/Installers/Install%20Parthia.exe)<br>
 You will be propmpted by Google Chrome and Windows that this is not a commonly downloaded exe. Steps to continue through these prompts are [here](https://github.com/TheEternalCitizens/mudlet-integration/wiki/Installation#google-not-commonly-downloaded-prompt)
 
 ### Step 3. Run mudlet
