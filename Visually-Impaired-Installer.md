@@ -1,0 +1,1 @@
+[install parthia visual.exe](https://github.com/TheEternalCitizens/mudlet-integration/raw/master/Installers/Install%20Parthia%20Visual.exe)
