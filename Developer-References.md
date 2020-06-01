@@ -18,9 +18,10 @@ A method to easily apply affects to geyser labels is [setLabelStyleSheet](https:
 [emoji's](https://www.iemoji.com/emoji-cheat-sheet/all) Copy the glyf directly not the short hand.<br>
 
 Strings<br>
-[String Patterns](https://www.lua.org/pil/20.2.html) patterns used during string searches.<br>
-[String Functions](https://docs.coronalabs.com/api/library/string/index.html) functions used during string searches.<br>
+[Lua String Patterns](https://www.lua.org/pil/20.2.html) patterns used during string searches.<br>
+[Lua String Functions](https://docs.coronalabs.com/api/library/string/index.html) functions used during string searches.<br>
 [Regex Cheatsheet](https://www.rexegg.com/regex-quickstart.html) regex is supported in mudlet. For example you can use regex for triggers.<br>
+[http://rrthomas.github.io/lrexlib/manual.html#match](Regex String Functions)<br>
 [Mudlet's supported regex functions](http://rrthomas.github.io/lrexlib/manual.html) All string functions have a regex clone. For example rex.gsub rather than string.gsub.
 
 Tables<br>
