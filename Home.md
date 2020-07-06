@@ -1,1 +1,1 @@
-Welcome to the mudlet-integration wiki!
+Welcome to the Parthia's wiki!
