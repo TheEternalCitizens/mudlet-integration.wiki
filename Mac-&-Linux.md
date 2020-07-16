@@ -6,7 +6,7 @@ Install [mudlet](https://www.mudlet.org/download/). Open it up, and add a new pr
 
 ![Screenshot from 2019-10-17 07-30-59](https://user-images.githubusercontent.com/3466499/67005268-38d67580-f0b0-11e9-9660-70ecffb995b7.png)
 
-Click "Offline" rather than "Connect" to load the profile without connecting. Open the "Package manager", which you can find in the "Toolbox" select menu in the toolbar at the top of the screen. "Install" all the `.xml` files in this project's `src/` directory which can be found [here](https://github.com/TheEternalCitizens/mudlet-integration/tree/master/src). Install `src/imgs.mpackage` as well. Do NOT install `send-text-to-all-games.mpackage`.<br>
+Click "Offline" rather than "Connect" to load the profile without connecting. Open the "Package manager", which you can find in the "Toolbox" select menu in the toolbar at the top of the screen. "Install" all the `.xml` files in this project's `src/` directory which can be found [here](https://github.com/TheEternalCitizens/mudlet-integration/tree/develop/src). Install `src/imgs.mpackage` as well. Do NOT install `send-text-to-all-games.mpackage`.<br>
 If you plan to create player scripts, you will want to also install the .xml packages in [Player Development Folders](https://github.com/TheEternalCitizens/mudlet-integration/tree/master/PlayerDevFolders).
 
 ![Screenshot from 2019-10-31 18-10-17](https://user-images.githubusercontent.com/54369722/74606862-ee86f480-50a1-11ea-9451-fa22941fb3fd.png)
