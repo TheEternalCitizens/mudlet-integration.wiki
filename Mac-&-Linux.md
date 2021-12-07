@@ -4,35 +4,35 @@ This is step by step series of examples that tell you how to install for Windows
 
 Install [mudlet](https://www.mudlet.org/download/).
 
-Open Mudlet.
-Create a new profile with the `New` button at the bottom of the Connection screen.
-In `Profile Name` enter `The Eternal City`.
-In `Server Address` enter `game.eternalcitygame.com`
-In `port` enter `6730`
-Do not enter a character name and password.
+Open Mudlet.<br/>
+Create a new profile with the `New` button at the bottom of the Connection screen.<br/>
+In `Profile Name` enter `The Eternal City`.<br/>
+In `Server Address` enter `game.eternalcitygame.com`<br/>
+In `port` enter `6730`<br/>
+Do not enter a character name and password.<br/>
 
 ![Mudlet Connection Screen](https://user-images.githubusercontent.com/54369722/145047589-daa4a4f4-fc0b-4279-bf99-36f7709a1cbd.png)
 
-Click `Connect`.
-You will be presented with a VERY simple screen.
-Do not attempt to login.
+Click `Connect`.<br/>
+You will be presented with a VERY simple screen.<br/>
+Do not attempt to login.<br/>
 
 Download the [https://github.com/TheEternalCitizens/mudlet-integration/raw/develop/Installers/parthia%20installer%20package.mpackage](parthia installer package.mpackage)
 
-If you would like to click and drag the installer to install.
-Locate the `parthia installer package.mpackage`
-Drag it into Mudlet with `The Eternal City` profile open running. Shown below.
+If you would like to click and drag the installer to install.<br/>
+Locate the `parthia installer package.mpackage`<br/>
+Drag it into Mudlet with `The Eternal City` profile open running. Shown below.<br/>
 
 ![TEC Simple Login Screen](https://user-images.githubusercontent.com/54369722/145047923-064421ec-add1-4d6f-9621-fcd4f383d985.png)
 
-If instead, you would like to install through Mudlet's package manager.
-Click the `Packages (exp.)` button at the top of the screen. It looks like a small box.
-A `Package Manger` window will open.
-Click `Install New Package`, browse to the location you saved `parthia installer package.mpackage` and select it.
-Click the `Open` button on the `Package Manger` window.
+If instead, you would like to install through Mudlet's package manager.<br/>
+Click the `Packages (exp.)` button at the top of the screen. It looks like a small box.<br/>
+A `Package Manger` window will open.<br/>
+Click `Install New Package`, browse to the location you saved `parthia installer package.mpackage` and select it.<br/>
+Click the `Open` button on the `Package Manger` window.<br/>
 ![Package Manager Window](https://user-images.githubusercontent.com/54369722/145050969-01549e17-6d9a-4604-b46a-732cc8f08c67.png)
-Restart Mudlet.
-Wait up to two minutes for parthia to install.
-Expect mapping errors, they can be ignored.
-You can now login.
+Restart Mudlet.<br/>
+Wait up to two minutes for parthia to install.<br/>
+Expect mapping errors, they can be ignored.<br/>
+You can now login.<br/>
 ![Mudlet Completed Install](https://user-images.githubusercontent.com/54369722/145096541-4d0cdea5-c0cf-4c29-97a2-c8a95310f015.png)
