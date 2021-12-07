@@ -4,15 +4,35 @@ This is step by step series of examples that tell you how to install for Windows
 
 Install [mudlet](https://www.mudlet.org/download/).
 
-Open Mudlet, and add a new profile with `game.eternalcitygame.com` as the host and `6730` as the port. Do not enter a character name and password.
+Open Mudlet.
+Create a new profile with the `New` button at the bottom of the Connection screen.
+In `Profile Name` enter `The Eternal City`.
+In `Server Address` enter `game.eternalcitygame.com`
+In `port` enter `6730`
+Do not enter a character name and password.
 
-![Screenshot from 2019-10-17 07-30-59](https://user-images.githubusercontent.com/3466499/67005268-38d67580-f0b0-11e9-9660-70ecffb995b7.png)
+![Mudlet Connection Screen](https://user-images.githubusercontent.com/54369722/145047589-daa4a4f4-fc0b-4279-bf99-36f7709a1cbd.png)
 
-Click "Offline" rather than "Connect" to load the profile without connecting. Open the "Package manager", which you can find in the "Toolbox" select menu in the toolbar at the top of the screen. "Install" all the `.xml` files in this project's `src/` directory which can be found [here](https://github.com/TheEternalCitizens/mudlet-integration/tree/develop/src). Install `src/imgs.mpackage` as well. Do NOT install `send-text-to-all-games.mpackage`.<br>
-If you plan to create player scripts, you will want to also install the .xml packages in [Player Development Folders](https://github.com/TheEternalCitizens/mudlet-integration/tree/develop/PlayerDevFolders).
+Click `Connect`.
+You will be presented with a VERY simple screen.
+Do not attempt to login.
 
-![Screenshot from 2019-10-31 18-10-17](https://user-images.githubusercontent.com/54369722/74606862-ee86f480-50a1-11ea-9451-fa22941fb3fd.png)
+Download the [https://github.com/TheEternalCitizens/mudlet-integration/raw/develop/Installers/parthia%20installer%20package.mpackage](parthia installer package.mpackage)
 
-Restart mudlet and connect to `The Eternal City`.<br>
-You may be prompted to update. We highly recommend installing updates as they are released.<br><br>
-If you do not plan to run multiple connections to `The Eternal City` at one time NO further steps are needed. If you do intend to run multiple concurrent connections to `The Eternal City` and you were NOT prompted to install updates after your first successful login, run `parthia repair`. This will install the `send-text-to-all-games.mpackage` mentioned above while properly removing the version provided by mudlet as a default package that is not compatible with The Eternal City. Preference commands you would like to send to all concurrent connections with `*`.
+If you would like to click and drag the installer to install.
+Locate the `parthia installer package.mpackage`
+Drag it into Mudlet with `The Eternal City` profile open running. Shown below.
+
+![TEC Simple Login Screen](https://user-images.githubusercontent.com/54369722/145047923-064421ec-add1-4d6f-9621-fcd4f383d985.png)
+
+If instead, you would like to install through Mudlet's package manager.
+Click the `Packages (exp.)` button at the top of the screen. It looks like a small box.
+A `Package Manger` window will open.
+Click `Install New Package`, browse to the location you saved `parthia installer package.mpackage` and select it.
+Click the `Open` button on the `Package Manger` window.
+![Package Manager Window](https://user-images.githubusercontent.com/54369722/145050969-01549e17-6d9a-4604-b46a-732cc8f08c67.png)
+Restart Mudlet.
+Wait up to two minutes for parthia to install.
+Expect mapping errors, they can be ignored.
+You can now login.
+![Mudlet Completed Install](https://user-images.githubusercontent.com/54369722/145096541-4d0cdea5-c0cf-4c29-97a2-c8a95310f015.png)
