@@ -21,7 +21,7 @@ You will be presented with a VERY simple screen.<br/>
 
 ## Drag and drop installation<br>
 <br>
-> Note only one installation method is needed. If you use this method skip the Mudlet package manager installation section.
+>Note only one installation method is needed. If you use this method skip the Mudlet package manager installation section.
 <br>
 Download `parthia installer package.mpckage` [here](https://github.com/TheEternalCitizens/mudlet-integration/raw/develop/Installers/parthia%20installer%20package.mpackage).<br>
 Locate the `parthia installer package.mpackage` file.<br>
@@ -36,7 +36,7 @@ You may find the mapping errors too distracting to login. The window will refres
 
 ## Mudlet package manager installation<br/>
 <br>
-> Note only one installation method is needed. If you use this method skip the drag and drop installation section.
+>Note only one installation method is needed. If you use this method skip the drag and drop installation section.
 <br>
 Click the `Packages (exp.)` button at the top of the screen. It looks like a small box.<br>
 A `Package Manger` window will open.<br>
