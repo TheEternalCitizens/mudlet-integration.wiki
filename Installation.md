@@ -36,7 +36,7 @@ You may find the mapping errors too distracting to login. The window will refres
 ## If instead, you would like to install through Mudlet's package manager.<br/>
 Click the `Packages (exp.)` button at the top of the screen. It looks like a small box.<br>
 A `Package Manger` window will open.<br>
-If you have not yet downloaded it `parthia installer package.mpckage` can be downloaded [here](https://github.com/TheEternalCitizens/mudlet-integration/raw/develop/Installers/parthia%20installer%20package.mpackage).<br>
+If you have not yet downloaded `parthia installer package.mpckage` it can be downloaded [here](https://github.com/TheEternalCitizens/mudlet-integration/raw/develop/Installers/parthia%20installer%20package.mpackage).<br>
 Click `Install New Package`, browse to the location you saved `parthia installer package.mpackage` and select it.<br>
 Click the `Open` button on the `Package Manger` window.<br>
 ![Package Manager Window](https://user-images.githubusercontent.com/54369722/145050969-01549e17-6d9a-4604-b46a-732cc8f08c67.png)
