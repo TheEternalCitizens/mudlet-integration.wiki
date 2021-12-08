@@ -22,7 +22,7 @@ You will be presented with a VERY simple screen.<br/>
 ## If you would like to click and drag the installer to install.<br/>
 Download `parthia installer package.mpckage` [here](https://github.com/TheEternalCitizens/mudlet-integration/raw/develop/Installers/parthia%20installer%20package.mpackage).<br>
 Locate the `parthia installer package.mpackage` file.<br>
-Drag it into Mudlet with `The Eternal City` profile open running. Shown below.<br>
+Drag it into Mudlet with `The Eternal City` profile open running, shown above.<br>
 
 Restart Mudlet.<br/>
 In most instances parthia will install within 30 seconds. It could take up to 2 minutes depending on your device and Internet connection.<br>
