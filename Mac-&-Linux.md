@@ -30,7 +30,7 @@ Download the [parthia installer package.mpackage](https://github.com/TheEternalC
     A `Package Manger` window will open.<br/>
     Click `Install New Package`, browse to the location you saved `parthia installer package.mpackage` and select it.<br/> 
     Click the `Open` button on the `Package Manger` window.<br/>
-![Package Manager Window](https://user-images.githubusercontent.com/54369722/145050969-01549e17-6d9a-4604-b46a-732cc8f08c67.png)
+    ![Package Manager Window](https://user-images.githubusercontent.com/54369722/145050969-01549e17-6d9a-4604-b46a-732cc8f08c67.png)
 
 Restart Mudlet.<br/>
 In most instances parthia will install within 30 seconds. It could take up to 2 minutes depending on your device and Internet connection.<br>
