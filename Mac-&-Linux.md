@@ -11,7 +11,7 @@ In `Server Address` enter `game.eternalcitygame.com`<br/>
 In `port` enter `6730`<br/>
 Do not enter a character name and password.<br/>
 
-![Mudlet Connection Screen](https://user-images.githubusercontent.com/54369722/145047589-daa4a4f4-fc0b-4279-bf99-36f7709a1cbd.png)
+![Mudlet Connection Screen](https://user-images.githubusercontent.com/54369722/145135700-2410a8af-6b47-4c46-815c-36b20c77949f.png)
 
 Click `Connect`.<br/>
 You will be presented with a VERY simple screen.<br/>
