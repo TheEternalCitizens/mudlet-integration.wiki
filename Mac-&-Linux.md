@@ -17,7 +17,7 @@ Do not enter a character name and password.<br/>
 You will be presented with a VERY simple screen.<br/>
 Do not attempt to login.<br/>
 
-Download the [https://github.com/TheEternalCitizens/mudlet-integration/raw/develop/Installers/parthia%20installer%20package.mpackage](parthia installer package.mpackage)
+Download the [parthia installer package.mpackage](https://github.com/TheEternalCitizens/mudlet-integration/raw/develop/Installers/parthia%20installer%20package.mpackage)
 
 If you would like to click and drag the installer to install.<br/>
 Locate the `parthia installer package.mpackage`<br/>
