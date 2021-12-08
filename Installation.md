@@ -36,6 +36,7 @@ You may find the mapping errors too distracting to login. The window will refres
 
 ## Mudlet package manager installation<br/>
 <br>
+>**Do not enter a character name and password.**<br/>
 >Note only one installation method is needed. If you use this method skip the drag and drop installation section.
 <br>
 Click the `Packages (exp.)` button at the top of the screen. It looks like a small box.<br>
