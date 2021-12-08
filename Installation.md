@@ -25,6 +25,13 @@ Download the [parthia installer package.mpackage](https://github.com/TheEternalC
 Locate the `parthia installer package.mpackage` file.<br>
 Drag it into Mudlet with `The Eternal City` profile open running. Shown below.<br>
 
+Restart Mudlet.<br/>
+In most instances parthia will install within 30 seconds. It could take up to 2 minutes depending on your device and Internet connection.<br>
+Expect mapping errors, they can be ignored.<br/>
+You can now login.<br/>
+You may find the mapping errors too distracting to login. The window will refresh if you reconnect, restart mudlet or process a failed login.<br>
+![Mudlet Completed Install](https://user-images.githubusercontent.com/54369722/145096541-4d0cdea5-c0cf-4c29-97a2-c8a95310f015.png)
+
 ## If instead, you would like to install through Mudlet's package manager.<br/>
 Click the `Packages (exp.)` button at the top of the screen. It looks like a small box.<br>
 A `Package Manger` window will open.<br>
