@@ -33,7 +33,7 @@ You may find the mapping errors too distracting to login. The window will refres
 ![here](https://user-images.githubusercontent.com/54369722/145096541-4d0cdea5-c0cf-4c29-97a2-c8a95310f015.png).
 
 ## Mudlet package manager installation<br/>
->**Note only one installation method is needed. If you use this method skip the drag and drop installation section.**
+>Note only one installation method is needed. If you use this method skip the drag and drop installation section.<br>
 
 Click the `Packages (exp.)` button at the top of the screen. It looks like a small box.<br>
 A `Package Manger` window will open.<br>
