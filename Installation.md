@@ -15,7 +15,7 @@ Click `Connect`.<br/>
 ![Mudlet Connection Screen](https://user-images.githubusercontent.com/54369722/145135700-2410a8af-6b47-4c46-815c-36b20c77949f.png)
 
 You will be presented with a VERY simple screen.<br/>
-Do not attempt to login.<br/>
+>**Do not attempt to login.**<br/>
 
 ![TEC Simple Login Screen](https://user-images.githubusercontent.com/54369722/145047923-064421ec-add1-4d6f-9621-fcd4f383d985.png)
 
