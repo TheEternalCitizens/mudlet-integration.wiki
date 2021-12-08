@@ -10,7 +10,7 @@ In `Profile Name` enter `The Eternal City`.<br/>
 In `Server Address` enter `game.eternalcitygame.com`<br/>
 In `port` enter `6730`<br/>
 Click `Connect`.<br/>
-**Do not enter a character name and password.**<br/>
+>**Do not enter a character name and password.**<br/>
 
 ![Mudlet Connection Screen](https://user-images.githubusercontent.com/54369722/145135700-2410a8af-6b47-4c46-815c-36b20c77949f.png)
 
