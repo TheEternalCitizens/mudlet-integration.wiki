@@ -1,6 +1,6 @@
 Parthia contains many prepackaged functions.
 
-<b><u>pecho</b></u><br>
+# pecho<br>
 display message to screen and send to tts system parthia talk.
 Usage `pecho(message, talkOnly, forceSpeech)`
 `message` string variable is the message to display and talk.
