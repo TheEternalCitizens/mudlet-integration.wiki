@@ -1,6 +1,6 @@
 Parthia contains many prepackaged functions.
 
-# pecho<br>
+## pecho<br>
 display message to screen and send to tts system parthia talk.
 Usage `pecho(message, talkOnly, forceSpeech)`
 `message` string variable is the message to display and talk.
@@ -8,7 +8,7 @@ Usage `pecho(message, talkOnly, forceSpeech)`
 `forceSpeech` will for talk even if parthia talk is disabled. Intended for use with `parthia talk thoughts` and `parthia talk speech` commands.
 This function uses [cecho()](https://wiki.mudlet.org/w/Manual:UI_Functions#cecho) to display message to screen. Supports all its color tags.
 
-<b><u>pechoLink</b></u><br>
+## pechoLink<br>
 display clickable message to screen and send to tts system parthia talk.
 Usage `pechoLink(message, command, hint, bool)` where
 `message` string variable, is the message to display and talk.
@@ -17,30 +17,30 @@ Usage `pechoLink(message, command, hint, bool)` where
 `bool` OPTIONAL boolean needs to always be true. mudlet reference is  `requires argument for the colouring to work.` pechoLink always assumes true and will set it accordingly. This exists to easy convert cechoLink function calls to pechoLink.
 This function  uses [cechoLink()](https://wiki.mudlet.org/w/Manual:UI_Functions#cechoLink) to show a clickable image to screen. Supports all its color tags.
 
-<b><u>UIManagerRegisterWindow</b></u><br>
+## UIManagerRegisterWindow<br>
 Registers a geyser window to be managed with UIManager.<br>
 Usage `UIManagerRegisterWindow(geyserContainer, displayToScreen)`, where geyserContainer is a geyser container you have made. displayToScreen is if you would like progress and events displayed to the player.<br>
 For a geyser container to be controlled with UIManager it has to first be registered. This registration has to occur at startup. A good place would be to put it at the bottom of the script that creates the geyser container you want managed. A managed window is NOT enabled by default.<br>
 
-<b><u>UIManagerEnableWindow</b></u><br>
+## UIManagerEnableWindow<br>
 Enable and show a window to display. This can also be done with command `display window enable "nameofyourwindow"`.<br>
 
-<b><u>UIManagerGUIframeThemes</b></u><br>
+## UIManagerGUIframeThemes<br>
 This is a config function. It creates layout themes. These themes are controlled with `display layout themeName`<br>
 Usage requires copying a template table and pasting it into a dedicated area within UIManagerGUIframeThemes. Within the `UIManagerGUIframeThemes(displayToScreen)` script you will see detailed instructions on how to do this.<br>
 This function exists because the only other method to create themes would be to save them to file. TEC is not able to send files over telnet.<br>
 
-<b><u>getPercentOfMainWindow</b></u><br>
+## getPercentOfMainWindow<br>
 Usage getPercentOfMainWindow(percent) returns a percent of the width and height of the main window.<br>
 Example of usage: `thirdMainWidth, thirdMainHeight = getPercentOfMainWindow(33)`.<br>
 This function is intended to be used within `UIManagerGUIframeThemes`.
 
-<b><u>GetUIManager</b></u><br>
+## GetUIManager<br>
 Returns the name of the UI Manager currently in use.<br>
 Supported UI Managers are: "GUIframe" and "none".<br>
 This function exists so code can be written that is UI manager specific.<br>
 
-<b><u>UIManagerShowWindow</b></u><br>
+## UIManagerShowWindow<br>
 Controls what geyser objects show in the current UI manager.<br>
 It's primary purpose is to add and remove windows without making the change permanent. Mainly this is needed so windows can be added to a UI manager on startup without permanently enabling that window.<br>
 If a window has been disable with `display disable windowName` it will not appear when tecSetGeyserUIObjects(windowName,true) is run. It needs to be enabled to add the window to a UI manager.<br>
@@ -55,7 +55,7 @@ Mode true, if you would like to add the geyser object the current UI manager.<br
 mode false, if you would like to remove the geyser object from the current UT manager.<br>
 displayToScreen is true if you would like the player to see these additions or removals.<br>
 
-<b><u>parthiaFileList(path)</b></u><br>
+## parthiaFileList(path)<br>
 returns a table containing files in a directory
 returns false if no files found.
 Will NOT return directories 
