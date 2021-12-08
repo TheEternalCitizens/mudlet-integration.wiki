@@ -19,11 +19,9 @@ You will be presented with a VERY simple screen.<br/>
 
 ![TEC Simple Login Screen](https://user-images.githubusercontent.com/54369722/145047923-064421ec-add1-4d6f-9621-fcd4f383d985.png)
 
-Download the [parthia installer package.mpackage](https://github.com/TheEternalCitizens/mudlet-integration/raw/develop/Installers/parthia%20installer%20package.mpackage), [here](https://github.com/TheEternalCitizens/mudlet-integration/raw/develop/Installers/parthia%20installer%20package.mpackage)
-
-
 ## If you would like to click and drag the installer to install.<br/>
-Locate the `parthia installer package.mpackage` file. Downloaded from the link above or download it [here](https://github.com/TheEternalCitizens/mudlet-integration/raw/develop/Installers/parthia%20installer%20package.mpackage) .<br>
+Download `parthia installer package.mpckage` [here](https://github.com/TheEternalCitizens/mudlet-integration/raw/develop/Installers/parthia%20installer%20package.mpackage).<br>
+Locate the `parthia installer package.mpackage` file.<br>
 Drag it into Mudlet with `The Eternal City` profile open running. Shown below.<br>
 
 Restart Mudlet.<br/>
@@ -36,7 +34,7 @@ You may find the mapping errors too distracting to login. The window will refres
 ## If instead, you would like to install through Mudlet's package manager.<br/>
 Click the `Packages (exp.)` button at the top of the screen. It looks like a small box.<br>
 A `Package Manger` window will open.<br>
-If you have not yet downloaded `parthia installer package.mpckage` it can be downloaded [here](https://github.com/TheEternalCitizens/mudlet-integration/raw/develop/Installers/parthia%20installer%20package.mpackage).<br>
+Download `parthia installer package.mpckage` [here](https://github.com/TheEternalCitizens/mudlet-integration/raw/develop/Installers/parthia%20installer%20package.mpackage).<br>
 Click `Install New Package`, browse to the location you saved `parthia installer package.mpackage` and select it.<br>
 Click the `Open` button on the `Package Manger` window.<br>
 ![Package Manager Window](https://user-images.githubusercontent.com/54369722/145050969-01549e17-6d9a-4604-b46a-732cc8f08c67.png)
