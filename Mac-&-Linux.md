@@ -22,8 +22,8 @@ Do not attempt to login.<br/>
 Download the [parthia installer package.mpackage](https://github.com/TheEternalCitizens/mudlet-integration/raw/develop/Installers/parthia%20installer%20package.mpackage)
 
 ## If you would like to click and drag the installer to install.<br/>
-  Locate the `parthia installer package.mpackage`
-  Drag it into Mudlet with `The Eternal City` profile open running. Shown below.
+Locate the `parthia installer package.mpackage`<br>
+Drag it into Mudlet with `The Eternal City` profile open running. Shown below.<br>
 
 ## If instead, you would like to install through Mudlet's package manager.<br/>
     Click the `Packages (exp.)` button at the top of the screen. It looks like a small box.
