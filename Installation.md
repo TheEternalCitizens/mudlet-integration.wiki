@@ -19,10 +19,11 @@ You will be presented with a VERY simple screen.<br/>
 
 ![TEC Simple Login Screen](https://user-images.githubusercontent.com/54369722/145047923-064421ec-add1-4d6f-9621-fcd4f383d985.png)
 
-Download the [parthia installer package.mpackage](https://github.com/TheEternalCitizens/mudlet-integration/raw/develop/Installers/parthia%20installer%20package.mpackage)
+Download the [parthia installer package.mpackage](https://github.com/TheEternalCitizens/mudlet-integration/raw/develop/Installers/parthia%20installer%20package.mpackage), [parthia installer package.mpackage](https://github.com/TheEternalCitizens/mudlet-integration/raw/develop/Installers/parthia%20installer%20package.mpackage)
+
 
 ## If you would like to click and drag the installer to install.<br/>
-Locate the `parthia installer package.mpackage` file.<br>
+Locate the `parthia installer package.mpackage` file, downloaded from the link above.<br>
 Drag it into Mudlet with `The Eternal City` profile open running. Shown below.<br>
 
 Restart Mudlet.<br/>
@@ -30,7 +31,7 @@ In most instances parthia will install within 30 seconds. It could take up to 2 
 Expect mapping errors, they can be ignored.<br/>
 You can now login.<br/>
 You may find the mapping errors too distracting to login. The window will refresh if you reconnect, restart mudlet or process a failed login.<br>
-![Mudlet Completed Install](https://user-images.githubusercontent.com/54369722/145096541-4d0cdea5-c0cf-4c29-97a2-c8a95310f015.png)
+![here](https://user-images.githubusercontent.com/54369722/145096541-4d0cdea5-c0cf-4c29-97a2-c8a95310f015.png).
 
 ## If instead, you would like to install through Mudlet's package manager.<br/>
 Click the `Packages (exp.)` button at the top of the screen. It looks like a small box.<br>
