@@ -1,4 +1,4 @@
-### Installing
+# Installing
 
 This is step by step series of examples that tell you how to install for Windows, Android, Linux or MacOS.
 
@@ -21,18 +21,20 @@ Do not attempt to login.<br/>
 
 Download the [parthia installer package.mpackage](https://github.com/TheEternalCitizens/mudlet-integration/raw/develop/Installers/parthia%20installer%20package.mpackage)
 
-If you would like to click and drag the installer to install.<br/>
-Locate the `parthia installer package.mpackage`<br/>
-Drag it into Mudlet with `The Eternal City` profile open running. Shown below.<br/>
+##If you would like to click and drag the installer to install.<br/>
+    Locate the `parthia installer package.mpackage`<br/>
+    Drag it into Mudlet with `The Eternal City` profile open running. Shown below.<br/>
 
-If instead, you would like to install through Mudlet's package manager.<br/>
-Click the `Packages (exp.)` button at the top of the screen. It looks like a small box.<br/>
-A `Package Manger` window will open.<br/>
-Click `Install New Package`, browse to the location you saved `parthia installer package.mpackage` and select it.<br/>
-Click the `Open` button on the `Package Manger` window.<br/>
+##If instead, you would like to install through Mudlet's package manager.<br/>
+    Click the `Packages (exp.)` button at the top of the screen. It looks like a small box.<br/>
+    A `Package Manger` window will open.<br/>
+    Click `Install New Package`, browse to the location you saved `parthia installer package.mpackage` and select it.<br/> 
+    Click the `Open` button on the `Package Manger` window.<br/>
 ![Package Manager Window](https://user-images.githubusercontent.com/54369722/145050969-01549e17-6d9a-4604-b46a-732cc8f08c67.png)
+
 Restart Mudlet.<br/>
-Wait up to two minutes for parthia to install.<br/>
+In most instances parthia will install within 30 seconds. It could take up to 2 minutes depending on your device and Internet connection.<br>
 Expect mapping errors, they can be ignored.<br/>
 You can now login.<br/>
+You may find the mapping errors too distracting to login. The window will refresh if you reconnect, restart mudlet or process a failed login.<br>
 ![Mudlet Completed Install](https://user-images.githubusercontent.com/54369722/145096541-4d0cdea5-c0cf-4c29-97a2-c8a95310f015.png)
