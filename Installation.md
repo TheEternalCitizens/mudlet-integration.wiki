@@ -19,7 +19,7 @@ You will be presented with a VERY simple screen.<br/>
 
 ![TEC Simple Login Screen](https://user-images.githubusercontent.com/54369722/145047923-064421ec-add1-4d6f-9621-fcd4f383d985.png)
 
-Download the [parthia installer package.mpackage](https://github.com/TheEternalCitizens/mudlet-integration/raw/develop/Installers/parthia%20installer%20package.mpackage), [parthia installer package.mpackage](https://github.com/TheEternalCitizens/mudlet-integration/raw/develop/Installers/parthia%20installer%20package.mpackage)
+Download the [parthia installer package.mpackage](https://github.com/TheEternalCitizens/mudlet-integration/raw/develop/Installers/parthia%20installer%20package.mpackage), [here](https://github.com/TheEternalCitizens/mudlet-integration/raw/develop/Installers/parthia%20installer%20package.mpackage)
 
 
 ## If you would like to click and drag the installer to install.<br/>
