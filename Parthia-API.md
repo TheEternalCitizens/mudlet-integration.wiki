@@ -75,7 +75,7 @@ end --if fileTable
 Set the target for the <target> filter system and save the target to file.
   Note: This will NOT change TEC target or @mtarg.\
 <b>Usage:</b><br>
-```parthiasetCharacterTarget("Ugly Bandit")```
+```parthiaSetCharacterTarget("Ugly Bandit")```
 
 ## parthiaGetCharacterTarget()<br>
 retruns a string. Containing the current know target for the <target> filter system.
