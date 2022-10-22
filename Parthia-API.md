@@ -60,14 +60,16 @@ returns a table containing files in a directory
 returns false if no files found.
 Will NOT return directories 
 <b>Usage:</b><br>
-```local fileTable = parthiaFileList(getMudletHomeDir()..[[/imgs/tabs]])
+```
+local fileTable = parthiaFileList(getMudletHomeDir()..[[/imgs/tabs]])
 if fileTable then
   for _, imageTypeValue in pairs(tecSettings.images) do
     --loop through images
   end --for pairs(tecSettings.images)
 else --no files were found
   pecho("No files were found it "..getMudletHomeDir()..[[/imgs/tabs]].."\n")
-end --if fileTable```
+end --if fileTable
+```
 
 ## parthiasetCharacterTarget(targetName)<br>
 Set the target for the <target> filter system and save the target to file.
