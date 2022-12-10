@@ -6,7 +6,7 @@ For a video tutorial go to the [Install Parthia](https://youtu.be/n8-9MX9NNS0) v
 The remainder of this page explains how to install Parthia for Windows, Android, Linux or MacOS.
 
 ## Install Mudlet<br>
-&emsp;Go to the mudlet download page: [Download Mudlet](https://www.mudlet.org/download/).
+&emsp;Go to the mudlet download page: [Download Mudlet](https://www.mudlet.org/download/){:target="_blank" rel="noopener"}
 
 Open Mudlet.<br/>
 Create a new profile with the `New` button at the bottom of the Connection screen.<br/>
