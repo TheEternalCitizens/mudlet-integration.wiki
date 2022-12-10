@@ -1,6 +1,9 @@
 # Create Connection
 
 For a video tutorial go to the [Install Parthia](https://youtu.be/n8-9MX9NNS0) video on github.
+[![IMAGE ALT TEXT](https://youtu.be/n8-9MX9NNS0/0.jpg)](https://youtu.be/n8-9MX9NNS0 "Install Parthia")
+
+
 
 This is step by step series of examples that tell you how to install for Windows, Android, Linux or MacOS.
 
