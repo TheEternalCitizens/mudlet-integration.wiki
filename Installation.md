@@ -6,8 +6,8 @@ For a video tutorial go to the [Install Parthia](https://youtu.be/n8-9MX9NNS0) v
 The remainder of this page explains how to install Parthia for Windows, Android, Linux or MacOS.
 
 ## Install Mudlet<br>
-&emsp;Go to the mudlet download page: [Download Mudlet](https://www.mudlet.org/download/){:target="_blank" rel="noopener"}
-[Stackoverflow The Key](https://stackoverflow.blog/2021/03/31/the-key-copy-paste/){:target="_blank" rel="noopener"}
+&emsp;Go to the mudlet download page: [Download Mudlet](https://www.mudlet.org/download/)<br/>
+&emsp;&emsp;The link above will not open a new tab unless you right click it and choose `New Tab`.<br/>
 Open Mudlet.<br/>
 Create a new profile with the `New` button at the bottom of the Connection screen.<br/>
 In `Profile Name` enter `The Eternal City`.<br/>
