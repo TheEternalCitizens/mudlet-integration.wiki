@@ -1,6 +1,6 @@
 # Create Connection
 
-For a video tutorial go to the [Install Parthia](https://youtu.be/n8-9MX9NNS0) video on github.
+For a video tutorial go to the [Install Parthia](https://youtu.be/n8-9MX9NNS0) video on github. By clicking the Install Parthia link or the image below.
 [![IMAGE ALT TEXT](https://i.ytimg.com/vi/n8-9MX9NNS0/hqdefault.jpg)](https://youtu.be/n8-9MX9NNS0 "Install Parthia")
 
 
