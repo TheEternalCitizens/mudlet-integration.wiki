@@ -1,7 +1,7 @@
 # Create Connection
 
 For a video tutorial go to the [Install Parthia](https://youtu.be/n8-9MX9NNS0) video on github.
-[![IMAGE ALT TEXT](https://youtu.be/n8-9MX9NNS0/0.jpg)](https://youtu.be/n8-9MX9NNS0 "Install Parthia")
+[![IMAGE ALT TEXT](https://i.ytimg.com/vi/n8-9MX9NNS0/hqdefault.jpg)](https://youtu.be/n8-9MX9NNS0 "Install Parthia")
 
 
 
