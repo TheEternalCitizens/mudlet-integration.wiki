@@ -1,7 +1,7 @@
 # Video Install Tutorial
 
-For a video tutorial go to the [Install Parthia](https://youtu.be/n8-9MX9NNS0) video on github. By clicking the Install Parthia link or the image below.
-[![Install Parthia Video Image Message Missing Click Here To View The Video](https://i.ytimg.com/vi/n8-9MX9NNS0/hqdefault.jpg)](https://youtu.be/n8-9MX9NNS0 "Install Parthia")
+For a video tutorial go to the [Install Parthia](https://youtu.be/wYqEHituG50) video on github. By clicking the Install Parthia link or the image below.
+[![Install Parthia Video Image Message Missing Click Here To View The Video](https://youtu.be/wYqEHituG50/hqdefault.jpg)](https://youtu.be/n8-9MX9NNS0 "Install Parthia")
 <br/><br/><br/>
 
 # Web Install Tutorial<br>
