@@ -10,7 +10,7 @@ The remainder of this page explains how to install Parthia for Windows, Android,
 &emsp;&emsp;The link above will not open a new tab unless you right click it and choose `New Tab`.<br/>
 &emsp;If you are using the Windows OS you can click the orange `Download Mudlet` button at the top of the page.
 <p align="center">
-  <img width="460" height="300" src="https://user-images.githubusercontent.com/54369722/206919981-65312091-7292-42f1-bde6-045581b3344b.png">
+  <img width="219" height="44" src="https://user-images.githubusercontent.com/54369722/206919981-65312091-7292-42f1-bde6-045581b3344b.png">
 </p>
 
 <br/><br/>
