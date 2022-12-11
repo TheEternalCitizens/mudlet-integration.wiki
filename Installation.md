@@ -1,4 +1,4 @@
-# Create Connection
+# Video Tutorial
 
 For a video tutorial go to the [Install Parthia](https://youtu.be/n8-9MX9NNS0) video on github. By clicking the Install Parthia link or the image below.
 [![Install Parthia Video Image Message Missing Click Here To View The Video](https://i.ytimg.com/vi/n8-9MX9NNS0/hqdefault.jpg)](https://youtu.be/n8-9MX9NNS0 "Install Parthia")
@@ -17,7 +17,7 @@ The remainder of this page explains how to install Parthia for Windows, Android,
   <img width="841" height="42" src="https://user-images.githubusercontent.com/54369722/206920204-4aa1245e-574e-43a5-9b14-ea9558e24026.png">
 </p>
 <br/><br/>
-# Create Connection
+# Create Connection<br/>
 ## Open Mudlet.<br/>
 Create a new profile with the `New` button at the bottom of the Connection screen.<br/>
 In `Profile Name` enter `The Eternal City`.<br/>
