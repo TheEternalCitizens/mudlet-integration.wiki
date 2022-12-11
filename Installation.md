@@ -5,8 +5,7 @@ For a video tutorial go to the [Install Parthia](https://youtu.be/n8-9MX9NNS0) v
 <br/><br/><br/>
 
 # Web Install Tutorial<br>
-### Download Mudlet<br>
-#### Download Mudlet installer for Windows<br>
+### Download Mudlet installer for Windows<br>
 &emsp;Go to the mudlet download page: [Download Mudlet](https://www.mudlet.org/download/)<br/>
 &emsp;&emsp;The link above will not open a new tab unless you right click it and choose `Open Link in New Tab`.<br/>
 &emsp;If you are using the Windows you can click the orange `Download Mudlet` button at the top of the page.
@@ -14,7 +13,7 @@ For a video tutorial go to the [Install Parthia](https://youtu.be/n8-9MX9NNS0) v
   <img width="219" height="44" src="https://user-images.githubusercontent.com/54369722/206919981-65312091-7292-42f1-bde6-045581b3344b.png">
 </p>
 
-#### Download Mudlet installer other operating systems (OS)<br>
+### Download Mudlet installer other operating systems (OS)<br>
 &emsp;If you are using a different operating system (OS) choose it from the tabs located below `Download for other platforms`.
 <p align="center">
   <img width="841" height="42" src="https://user-images.githubusercontent.com/54369722/206920204-4aa1245e-574e-43a5-9b14-ea9558e24026.png">
@@ -26,7 +25,7 @@ Example link for macOS:
 </p>
 <p align="center">
 Example link for Linux:
-  <img width="174" height="23" src="https://user-images.githubusercontent.com/54369722/206921408-79c76d36-9a69-4fc0-aa04-dc39f456f51b.png">
+  <img width="166" height="22" src="https://user-images.githubusercontent.com/54369722/206921408-79c76d36-9a69-4fc0-aa04-dc39f456f51b.png">
 </p>
 
 <br/><br/>
