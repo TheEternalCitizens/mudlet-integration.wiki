@@ -28,6 +28,12 @@ Example link for Linux:
   <img width="166" height="22" src="https://user-images.githubusercontent.com/54369722/206921408-79c76d36-9a69-4fc0-aa04-dc39f456f51b.png">
 </p>
 
+### Install Mudlet<br>
+&emsp;After downloading the Mudlet installer for your operating system (OS). Double click the installer and follow the instructions provided by the installer.<br/>
+
+&emsp;For video tutorials on installing link you can use the links below
+&emsp;&emsp;[Linux Mudlet Installation Tutorial Video](https://www.youtube.com/watch?v=LIJuFra-KKc)
+
 <br/><br/>
 # Create Connection<br/>
 ## Open Mudlet.<br/>
