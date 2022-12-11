@@ -1,11 +1,11 @@
-# Video Tutorial
+# Video Install Tutorial
 
 For a video tutorial go to the [Install Parthia](https://youtu.be/n8-9MX9NNS0) video on github. By clicking the Install Parthia link or the image below.
 [![Install Parthia Video Image Message Missing Click Here To View The Video](https://i.ytimg.com/vi/n8-9MX9NNS0/hqdefault.jpg)](https://youtu.be/n8-9MX9NNS0 "Install Parthia")
 <br/><br/><br/>
 The remainder of this page explains how to install Parthia for Windows, Android, Linux or MacOS.
 
-## Install Mudlet<br>
+## Web Install Tutorial<br>
 &emsp;Go to the mudlet download page: [Download Mudlet](https://www.mudlet.org/download/)<br/>
 &emsp;&emsp;The link above will not open a new tab unless you right click it and choose `Open Link in New Tab`.<br/>
 &emsp;If you are using the Windows OS you can click the orange `Download Mudlet` button at the top of the page.
