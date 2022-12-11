@@ -8,7 +8,7 @@ For a video tutorial go to the [Install Parthia](https://youtu.be/n8-9MX9NNS0) v
 
 ## Download and Install Mudlet<br/>
 ### Mudlet Install tutorial Videos<br>
-&emsp;For video tutorials on installing link you can use the links below:<br/>
+&emsp;For video tutorials on installing Mudlet you can use the links below:<br/>
 &emsp;&emsp;[Windows Mudlet Installation Tutorial Video](https://www.youtube.com/watch?v=BLem0ZD6yRo)<br/>
 &emsp;&emsp;[Linux Mudlet Installation Tutorial Video](https://www.youtube.com/watch?v=LIJuFra-KKc)<br/>
 &emsp;&emsp;[macOS Mudlet Installation Tutorial Video](https://www.youtube.com/watch?v=Ug4I8gNUhdg)<br/>
