@@ -14,7 +14,7 @@ For a video tutorial go to the [Install Parthia](https://youtu.be/n8-9MX9NNS0) v
   <img width="219" height="44" src="https://user-images.githubusercontent.com/54369722/206919981-65312091-7292-42f1-bde6-045581b3344b.png">
 </p>
 
-#### Download Mudlet installer other operating system (OS)<br>
+#### Download Mudlet installer other operating systems (OS)<br>
 &emsp;If you are using a different operating system (OS) choose it from the tabs located below `Download for other platforms`.
 <p align="center">
   <img width="841" height="42" src="https://user-images.githubusercontent.com/54369722/206920204-4aa1245e-574e-43a5-9b14-ea9558e24026.png">
@@ -24,6 +24,11 @@ For a video tutorial go to the [Install Parthia](https://youtu.be/n8-9MX9NNS0) v
 Example link for macOS:
   <img width="174" height="23" src="https://user-images.githubusercontent.com/54369722/206921240-990a3037-d671-4219-ab2f-55316a3b01be.png">
 </p>
+<p align="center">
+Example link for Linux:
+  <img width="174" height="23" src="https://user-images.githubusercontent.com/54369722/206921408-79c76d36-9a69-4fc0-aa04-dc39f456f51b.png">
+</p>
+
 <br/><br/>
 # Create Connection<br/>
 ## Open Mudlet.<br/>
