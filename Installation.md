@@ -14,7 +14,7 @@ For a video tutorial go to the [Install Parthia](https://youtu.be/n8-9MX9NNS0) v
 </p>
 
 ### Download Mudlet installer other operating systems (OS)<br>
-&emsp;If you are using a different operating system (OS) choose it from the tabs located below `Download for other platforms`.
+&emsp;If you are using a different operating system (OS) it will already be selected in the tabs located below `Download for other platforms`.
 <p align="center">
   <img width="841" height="42" src="https://user-images.githubusercontent.com/54369722/206920204-4aa1245e-574e-43a5-9b14-ea9558e24026.png">
 </p>
