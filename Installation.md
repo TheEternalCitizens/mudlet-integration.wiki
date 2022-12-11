@@ -7,7 +7,7 @@ The remainder of this page explains how to install Parthia for Windows, Android,
 
 ## Install Mudlet<br>
 &emsp;Go to the mudlet download page: [Download Mudlet](https://www.mudlet.org/download/)<br/>
-&emsp;&emsp;The link above will not open a new tab unless you right click it and choose `New Tab`.<br/>
+&emsp;&emsp;The link above will not open a new tab unless you right click it and choose `Open Link in New Tab`.<br/>
 &emsp;If you are using the Windows OS you can click the orange `Download Mudlet` button at the top of the page.
 <p align="center">
   <img width="219" height="44" src="https://user-images.githubusercontent.com/54369722/206919981-65312091-7292-42f1-bde6-045581b3344b.png">
@@ -17,6 +17,7 @@ The remainder of this page explains how to install Parthia for Windows, Android,
   <img width="841" height="42" src="https://user-images.githubusercontent.com/54369722/206920204-4aa1245e-574e-43a5-9b14-ea9558e24026.png">
 </p>
 <br/><br/>
+# Create Connection
 ## Open Mudlet.<br/>
 Create a new profile with the `New` button at the bottom of the Connection screen.<br/>
 In `Profile Name` enter `The Eternal City`.<br/>
